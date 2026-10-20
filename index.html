@@ -3,59 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coming Soon | Something Extraordinary</title>
-    <meta name="description" content="Our new website is under construction. Stay tuned for something extraordinary.">
+    <title>NXZ | Your Google Drive files, organized</title>
+    <meta name="description" content="NXZ is an app by Hayaii that connects to your Google Drive so you can browse, open and organize the files you choose.">
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Background Particle Canvas -->
-    <canvas id="particleCanvas"></canvas>
-    <div class="overlay"></div>
-    
-    <div class="container">
-        <!-- Main Glassmorphism Card -->
-        <div class="glass-card" id="mainCard">
-            <div class="status-badge">
-                <span class="pulse-dot"></span>
-                System Initializing
-            </div>
-            
-            <h1 class="glitch-text" data-text="COMING SOON">COMING SOON</h1>
-            <p class="subtitle">We're building an experience that will redefine your expectations. The future is arriving shortly on this domain.</p>
-            
-            <div class="notify-container">
-                <p>Be the first to know when we launch</p>
-                <form id="notifyForm" class="notify-form">
-                    <div class="input-wrapper">
-                        <input type="email" id="emailInput" placeholder="Enter your email address" required aria-label="Email Address">
-                        <button type="submit" id="submitBtn">
-                            <span class="btn-text">Notify Me</span>
-                            <span class="btn-icon">→</span>
-                        </button>
-                    </div>
-                </form>
-                <div class="success-message" id="successMsg">
-                    Welcome to the vanguard. We'll be in touch soon.
-                </div>
-            </div>
+    <header class="site-header">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="" width="32" height="32">NXZ</a>
+        <nav class="site-nav" aria-label="Main">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="privacy-policy/index.html">Privacy Policy</a>
+            <a href="terms/index.html">Terms of Service</a>
+        </nav>
+    </header>
 
-            <!-- Social Media Links -->
-            <div class="social-links">
-                <a href="#" class="social-btn" aria-label="Twitter">
-                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
-                </a>
-                <a href="#" class="social-btn" aria-label="Instagram">
-                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                </a>
-                <a href="#" class="social-btn" aria-label="LinkedIn">
-                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                </a>
+    <main>
+        <section class="hero">
+            <h1>Your Google Drive files,<br>organized with NXZ</h1>
+            <p>NXZ is an app by Hayaii that connects to your Google Drive so you can browse, open and organize the files you choose, all from one simple workspace.</p>
+            <a href="mailto:support@hayaii.com?subject=NXZ%20early%20access" class="btn">Request early access <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section class="features" aria-label="Features">
+            <div class="card">
+                <h2>Connect Google Drive</h2>
+                <p>Sign in with your Google account and grant NXZ access to Google Drive. You can revoke access at any time.</p>
             </div>
-        </div>
-    </div>
-    <script src="script.js"></script>
+            <div class="card">
+                <h2>Pick the files you need</h2>
+                <p>Choose files from your Drive to view, import into NXZ, or save NXZ output back to your Drive.</p>
+            </div>
+            <div class="card">
+                <h2>Stay in control</h2>
+                <p>Your data is only used to provide NXZ features to you. We don't sell it, and we don't use it for advertising.</p>
+            </div>
+        </section>
+
+        <section class="card google-data" aria-labelledby="google-data-title">
+            <h2 class="section-title" id="google-data-title">How NXZ uses your Google data</h2>
+            <p>NXZ asks for permission to access Google Drive only so that it can:</p>
+            <ul>
+                <li>list and open the Drive files you select inside NXZ;</li>
+                <li>create or update files in your Drive when you ask NXZ to save something there;</li>
+                <li>show your Google account name and email so you know which account is connected.</li>
+            </ul>
+            <p>NXZ's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Read the full <a href="privacy-policy/index.html">NXZ Privacy Policy</a> for details.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <nav aria-label="Footer">
+            <a href="privacy-policy/index.html">Privacy Policy</a>
+            <a href="terms/index.html">Terms of Service</a>
+            <a href="mailto:support@hayaii.com">support@hayaii.com</a>
+        </nav>
+        <p>&copy; 2026 Hayaii (hayaii.com). All rights reserved.</p>
+    </footer>
 </body>
 </html>
